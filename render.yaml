@@ -37,6 +37,8 @@ services:
         sync: false
       - key: DATABASE_URL
         sync: false
+      - key: SERVER_SECRET
+        sync: false
       - key: REDIS_URL
         sync: false
       - key: FEISHU_WEBHOOK_URL
